@@ -1,4 +1,4 @@
-# Hi, I'm Haoheng Huang · 黄浩恒
+# Hi, I'm Chris
 
 **Digital IC Design Engineer · Engineering Doctoral Student**  
 数字 IC 前端设计工程师 · 工程博士在读
