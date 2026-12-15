@@ -20,13 +20,13 @@ I work on RTL design, FPGA development and intelligent engineering workflows. My
 
 #### [FPGA Agent Flow ↗](https://github.com/hhh2639168682/orca-auto-fpga-flow)
 
-An open-source workflow for coordinating FPGA timing experiments with Orca Bot. It brings together independent worker roles, Git worktrees, verification evidence and engineering gates.
+An open-source multi-agent engineering framework for general FPGA development — covering feature bring-up, bug fixes, timing closure and resource optimization. It combines independent worker roles, role-scoped Git worktrees, simulation evidence and deterministic SQLite acceptance gates (`sim` / `synth` / `route`).
 
-面向 FPGA 时序实验的多智能体协作流程，结合独立角色、Git 工作树、验证证据和工程验收规则，让实验过程可追溯、可恢复。
+面向通用 FPGA 研发的多智能体工程框架，覆盖功能开发、缺陷修复、时序收敛与资源优化。结合独立角色、按角色隔离的 Git 工作树、仿真证据和确定性 SQLite 验收门禁（支持 `sim` / `synth` / `route` 工作流与可插拔验收策略），让研发过程可追溯、防篡改、可恢复。
 
-The repository includes a 64-bit priority encoder example with Icarus Verilog simulation, synthetic timing fixtures and optional Vivado scripts.
+The repository includes workflow templates (`sim`, `synth` signoff, `route` timing & utilization), plus a runnable 64-bit priority encoder example with Icarus Verilog simulation and optional Vivado Tcl scripts.
 
-`SystemVerilog` · `Python` · `Git` · `Vivado` · `AI Agents`
+`Verilog` · `SystemVerilog` · `Python` · `Git` · `Vivado` · `AI Agents`
 
 ---
 
