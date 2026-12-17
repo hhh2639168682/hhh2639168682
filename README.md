@@ -16,7 +16,7 @@ I work on RTL design, FPGA development and intelligent engineering workflows. My
 - **AI for Engineering** — multi-agent workflows and evidence-based decisions
 - **Research** — wafer-scale networks and topology-aware computing
 
-### Featured project · 开源项目
+### Featured projects · 开源项目
 
 #### [FPGA Agent Flow ↗](https://github.com/hhh2639168682/orca-auto-fpga-flow)
 
@@ -27,6 +27,14 @@ An open-source multi-agent engineering framework for general FPGA development �
 The repository includes workflow templates (`sim`, `synth` signoff, `route` timing & utilization), plus a runnable 64-bit priority encoder example with Icarus Verilog simulation and optional Vivado Tcl scripts.
 
 `Verilog` · `SystemVerilog` · `Python` · `Git` · `Vivado` · `AI Agents`
+
+#### [UVM Wave Debug ↗](https://github.com/hhh2639168682/uvm-wave-debug)
+
+A waveform-driven UVM failure localization and fix-loop Agent Skill powered by [Tencent/wave-mcp](https://github.com/Tencent/wave-mcp). It pairs FST/VCD/FSDB waveforms and SystemVerilog netlists with simulation logs and RTL source to trace root causes, supporting both lightweight localization and full archived fix workflows with dual human confirmation gates and module-level simulation signoff.
+
+面向 UVM 仿真失败定位与修复闭环的波形驱动 Agent Skill，结合腾讯蓬莱实验室开源的 [Tencent/wave-mcp](https://github.com/Tencent/wave-mcp)，以 FST/VCD/FSDB 波形与 RTL 网表作为主证据联动仿真日志与源码追查首因，支持轻量定位与完整归档双模式，并在端到端修复中强制执行定位确认门、方案确认门与模块级仿真验证。
+
+`UVM` · `SystemVerilog` · `Waveform Debug` · `MCP` · `AI Agents`
 
 ---
 
